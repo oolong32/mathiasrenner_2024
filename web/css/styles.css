@@ -60,7 +60,6 @@ header a {
 header a:hover { text-decoration: underline; }
 header h1 a {
   cursor: pointer;
-  text-transform: uppercase;
 }
 main { width: 100%; }
 body#portfolio main p { text-align: center; }
