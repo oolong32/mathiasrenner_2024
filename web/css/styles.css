@@ -59,7 +59,7 @@ header {
   background: white;
 }
 header a {
-  font-size: 0.95rem !important;
+  font-size: 0.75rem !important;
   display: inline-block;
   white-space: nowrap;
   color: black;
